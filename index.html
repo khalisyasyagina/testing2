@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BA Explore</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+    <style>
+        .glass { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.3); }
+        /* .scrollbar-hide::-webkit-scrollbar { display: none; }
+        #result li { 
+            display: flex;
+            align-items: center;
+            padding: 0.75rem;
+            background-color: white;
+            border: 1px solid #f1f5f9;
+            border-radius: 0.75rem;
+            font-size: 11px;
+            font-weight: 500;
+            color: #475569;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            transition: all 0.2s;
+            margin-bottom: 0.5rem;
+        }
+        #result li:hover {
+            border-color: #c7d2fe;
+        } */
+    </style>
+</head>
+<body>
+    <!-- nav -->
+     <nav class="fixed top-0 left-0 w-full h-20 bg-[#FCF6B1] border-b border-slate-100 flex items-center justify-between px-8 z-30">
+        <!-- logo -->
+        <section class="flex items-center gap-4 shrink-0">
+          <a href="index-opening.html" class="flex items-center gap-4 hover:opacity-60 transition-opacity">
+            <div class="w-10 h-10 bg-[#E3170A] rounded-xl flex items-center justify-center text-white font-black shadow-lg shadow-[#7A5A0026] transform-rotate-2">
+            BA!
+            </div>
+            <div>
+                <h2 class="text-lg font-extrabold tracking-tight">BA<span class="text-[#E3170A]"> Explore</span></h2>
+                <p class="text-[9px] font-bold text-slate-400 uppercase tracking-widest mt-0.5">Easiest Way to Travel!</p>
+            </div>
+          </a>
+        </section>
+
+        <!-- menu -->
+         <section class="flex items-center gap-6">
+            <a href="#about" class="text-sm font-bold text-slate-600 hover:text-[#E3170A] transition-colors">About</a>
+            <a href="#product" class="text-sm font-bold text-slate-600 hover:text-[#E3170A] transition-colors">Product</a>
+            <a href="#contact" class="text-sm font-bold text-slate-600 hover:text-[#E3170A] transition-colors">Contact</a>
+         </section>
+     </nav>
+
+    <!-- header -->
+     <header class="header">
+        <div class="background"></div>
+        <h1 class="background-title">Banda Aceh Explore</h1>
+        <h2 class="subtitle">Your Journey Through Banda Aceh Starts Here.</h2>
+     </header>
+    <!-- content -->
+     <main class="content">
+        <!-- about -->
+         <section id="about" class="content-product">
+            <div>
+                <h1 class="content-product-title">Get to Know BA Explore</h1>
+            </div>
+
+            <div class="lead-text">
+                <p>
+                    “Banda Aceh Explore is an interactive map platform designed to help users explore Banda Aceh in a more personalized and meaningful way. Users can customize the map display based on their preferences—such as changing basemaps and colors—and discover spatial patterns through intuitive tools like heatmaps and clustering. By combining flexibility and simple data exploration, BA Explore makes it easier to understand the city and uncover insights in a more engaging way.”
+                </p>
+            </div>
+            <div class="main-content"></div>
+         </section>
+
+        <!-- layanan -->
+         <section id="product" class="content-product">
+            <h1 class="content-product-title">Features</h1>
+            <section class="content-product-column">
+            <div class="product-card">
+                <h2>My Map</h2>
+                <p>Customize your map display, from basemap to colors, based on your preferences.</p>
+                <img src="/asset/mymap.jpeg" alt="my map" />
+                <button class="button-primary">
+                    <a href="index-map.html">Go Find Out</a>
+                </button>
+            </div>
+
+            <div class="product-card">
+                <h2>Discovery Mode</h2>
+                <p>See patterns on the map with heatmaps, clustering, and easy-to-use tools.</p>
+                <img src="/asset/discoverymode.jpeg" alt="discovery mode" />
+                <button class="button-primary">
+                    <a href="index-map.html">Go Find Out</a>
+                </button>
+            </div>
+            </section>
+            <button class="button-primary">
+                <a href="index-map.html">Go Find Out</a>
+            </button>
+         </section>
+     </main>
+
+    <!-- footer -->
+     <footer id="contact" class="footer">
+        <section class="footer-info">
+            <div class="info-card">
+                <img src="/asset/mail.svg" alt="email" />
+                <p>anggie.bahrend12@gmail.com</p>
+            </div>
+        </section>
+
+        <section class="footer-info-icon">
+            <div class="info-icon">
+                <a href="https://www.instagram.com/khalisyasyagina/" target="_blank">
+                    <img src="/asset/instgram.svg" alt="instagram">
+                </a>
+                <a href="https://www.linkedin.com/in/khalisya-syagina15/" target="_blank">
+                    <img src="/asset/linkedin.svg" alt="Linked In">
+                </a>
+            </div>
+
+            <div class="info-copy">
+                <small>© 2026 Banda Aceh Explore | Khalisya Syagina Anggie Bahrend</small>
+            </div>
+        </section>
+     </footer>
+    <script src="app.js"></script>
+</body>
+</html>
